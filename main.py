@@ -1,9 +1,6 @@
 """Loading-screen tip for surviving everyday adult life."""
 
-TIP = (
-    "Tip: If adult life is stuck at 99%, check laundry "
-    "— it respawned while you were answering emails about rent."
-)
+TIP = "Tip: Adult life has no loading bar, so check the laundry — it respawned while you were reading emails about rent."
 
 
 def write_tip(path):
